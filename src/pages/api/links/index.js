@@ -1,4 +1,5 @@
-import prisma from '../../../lib/prisma';
+import prisma from "../../../lib/prisma";
+
 import { CODE_REGEX, isValidUrl, generateCode } from '../../../lib/validators';
 
 
